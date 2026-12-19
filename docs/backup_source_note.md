@@ -14,3 +14,6 @@
 | Other candidates (not verified) | More public Telegram channels (check that each is open and active before adding it to `CHANNELS`); the Astana Hub vacancy page (check permission first) |
 
 The backup data is **not** merged into the main table.
+
+- Jooble collection date: 2026-12-17 (local metadata: 2026-12-17 17:03)
+- robots.txt checked: 2026-12-19

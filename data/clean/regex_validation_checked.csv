@@ -7,7 +7,7 @@ id,city,level,ai_mention,skills_found,city_error,level_error,ai_error,skills_err
 @workitkz_7871,Astana,Unknown,0,"java, sql, docker, kubernetes, git, linux",0,0,0,0,,draft review by Claude (AI assistant); team members must re-check before the defence
 @datajobskz_940,Almaty,Unknown,0,"python, sql",0,0,0,0,,draft review by Claude (AI assistant); team members must re-check before the defence
 @datajobskz_551,Astana,Unknown,1,"python, javascript, sql, linux",0,0,0,0,,draft review by Claude (AI assistant); team members must re-check before the defence
-@workitkz_6917,Almaty,Unknown,0,"java, golang, sql, docker, kubernetes",0,0,0,1,#java hashtag but the job asks for Go; skill_java is a false positive from the hashtag,draft review by Claude (AI assistant); team members must re-check before the defence
+@workitkz_6917,Almaty,Unknown,0,"golang, sql, docker, kubernetes",0,0,0,0,#java hashtag but the job asks for Go; skill_java is a false positive from the hashtag,draft review by Claude (AI assistant); team members must re-check before the defence
 @aitujobs_227,Unknown,Unknown,0,"javascript, typescript, sql, nodejs, docker, git, linux",0,0,0,0,,draft review by Claude (AI assistant); team members must re-check before the defence
 @workitkz_7050,Almaty,Unknown,0,python,0,0,0,0,,draft review by Claude (AI assistant); team members must re-check before the defence
 @devkz_jobs_6721,Almaty,Senior,1,"python, sql, git",0,0,0,0,,draft review by Claude (AI assistant); team members must re-check before the defence
