@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | 9 public Telegram channels | main | Web API (Telethon) + SQLite | `collect_telegram.py` | `data/raw/telegram_posts_masked.db`, `telegram_posts_team.csv` | 8,252 posts | 2026-12-17 (post dates 2021-08-15 to 2026-12-17) |
 | GitHub REST API, users in Kazakhstan | second source (merged) | Web API | `collect_github_repos.py` | `data/raw/github_repos_raw.csv` | 7,111 repositories | see the GitHub run date in the team's notes |
-| Jooble API | backup only | Web API | `collect_jooble.py` | `data/raw/jooble_vacancies_raw.csv` (not included here) | 687 according to the team document | see `docs/backup_source_note.md` |
+| Jooble API | backup only | Web API | `collect_jooble.py` | `data/raw/jooble_vacancies_raw.csv` (backup pilot) | 687 (collected 2026-12-17, separate from main table) | see `docs/backup_source_note.md` |
 
 Generated (synthetic) rows: **0**. The column `is_generated` is 0 for every row of `data/clean/main_jobs.csv`.
 
