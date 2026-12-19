@@ -12,3 +12,4 @@ data/raw/telegram_posts_raw.csv
 __pycache__/
 .ipynb_checkpoints/
 *.pyc
+.idea/
