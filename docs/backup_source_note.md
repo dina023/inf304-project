@@ -7,3 +7,5 @@
 | Key input | Interactive prompt (`Jooble API key` via `getpass`) or `JOOBLE_KEY` environment variable; key is not stored in the notebook or script |
 | Run & stop | 92 requests completed; hit HTTP `429` retry waits and stopped with `KeyboardInterrupt` |
 | Saved output | `data/raw/jooble_vacancies_raw.csv` with 687 rows, 13 columns, and 687 unique `id` values; sample rows in the notebook show `title`, `company`, `location` (`Удаленно`, `Алматы`), and `updated` |
+
+Collected: 2026-12-17.
