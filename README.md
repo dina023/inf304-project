@@ -8,7 +8,7 @@ Team: Dina, Kamshat, Rahila. Topic A2.
 
 | Path | What it is |
 | --- | --- |
-| `report.pdf` | Final report (11 pages + appendix) |
+| `report.pdf` | Final report (13 pages including appendices) |
 | `slides.pdf` | Defence slides (9 slides, about 10 minutes) |
 | `analysis.ipynb` | The whole analysis in one notebook; runs from top to bottom without errors |
 | `dina_analysis.ipynb` | Part 1: collection log, cleaning, regex features, wrangling, data dictionary |
