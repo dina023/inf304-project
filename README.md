@@ -30,13 +30,3 @@ jupyter nbconvert --to notebook --execute analysis.ipynb --output analysis.ipynb
 
 Run from this folder. Order if you use the three notebooks: `dina_analysis.ipynb` first (it writes `data/clean/`), then the other two.
 The collection scripts need your own keys as environment variables (`TG_API_ID`, `TG_API_HASH`, `GITHUB_TOKEN`, `JOOBLE_KEY`). Never commit keys, `tg_session.session` or the `private/` folder.
-
-## Before you submit (checklist)
-
-1. Read `analysis.ipynb` completely. Each member must explain at least three cells of the others at the defence (`docs/defence_notes.md`).
-2. Add `data/raw/jooble_vacancies_raw.csv` (687 rows according to your team document) and fill in the robots.txt date in `docs/backup_source_note.md`.
-3. Open `data/clean/regex_validation_checked.csv`: the 30-row check was done by the AI assistant; re-check at least 10 rows yourselves.
-4. Sign the contribution table (report section 9), and correct it if the real split of work was different.
-5. Submit 48 hours before the defence: one ZIP or this repository.
-
-Русская заметка: все числа в отчёте берутся из `results/*.json`, которые пишут ноутбуки. Если вы пересоберёте данные, перезапустите `analysis.ipynb`, а потом пересоберите отчёт.
