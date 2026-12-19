@@ -13,10 +13,10 @@
   "date_min": "2021-08-15",
   "date_max": "2026-12-17",
   "regex_errors": {
-    "city_error": 0,
-    "level_error": 0,
-    "ai_error": 0,
-    "skills_error": 1
+    "city_error": 1,
+    "level_error": 2,
+    "ai_error": 1,
+    "skills_error": 2
   },
   "city_known_pct": 76.49205667668527,
   "level_counts": {
