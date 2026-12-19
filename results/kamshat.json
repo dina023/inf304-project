@@ -1,0 +1,193 @@
+{
+  "n_posts": 4658,
+  "ai_total": 1276,
+  "ai_pct": 27.39373121511378,
+  "top10": {
+    "sql": 54.5,
+    "git": 35.3,
+    "python": 34.3,
+    "docker": 28.6,
+    "javascript": 19.5,
+    "kubernetes": 14.0,
+    "linux": 13.7,
+    "qa": 12.0,
+    "java": 11.8,
+    "react": 11.7
+  },
+  "ai_by_city": {
+    "Almaty": 24.2,
+    "Astana": 28.0
+  },
+  "ai_by_level": {
+    "Junior": 21.2,
+    "Middle": 22.1,
+    "Senior": 40.0,
+    "Unknown": 26.4
+  },
+  "ai_by_year": {
+    "2021": 51.1,
+    "2022": 33.3,
+    "2023": 17.9,
+    "2024": 30.9,
+    "2025": 19.8,
+    "2026": 32.7
+  },
+  "by_year_posts": {
+    "2021": 47,
+    "2022": 141,
+    "2023": 179,
+    "2024": 463,
+    "2025": 1712,
+    "2026": 2116
+  },
+  "views_pct": [
+    1448.5,
+    3848.5,
+    7070.5,
+    9087.0,
+    15518.15000000003
+  ],
+  "median_years": 3.0,
+  "years_known": 1941,
+  "corr_views_len": 0.15617423100646377,
+  "top_pairs": [
+    [
+      "python",
+      "sql",
+      1152
+    ],
+    [
+      "sql",
+      "git",
+      1110
+    ],
+    [
+      "sql",
+      "docker",
+      1039
+    ],
+    [
+      "docker",
+      "git",
+      906
+    ],
+    [
+      "python",
+      "docker",
+      696
+    ]
+  ],
+  "stack_size": {
+    "1-4 skills": 2810,
+    "5+ skills": 1159,
+    "no skill": 689
+  },
+  "top3_city": {
+    "Almaty": "sql (55%), git (39%), python (31%)",
+    "Astana": "sql (57%), git (38%), python (34%)",
+    "Karaganda": "sql (52%), linux (20%), git (18%)"
+  },
+  "top3_level": {
+    "Junior": "sql (49%), git (42%), python (30%)",
+    "Middle": "sql (60%), git (53%), docker (37%)",
+    "Senior": "sql (61%), python (45%), docker (39%)"
+  },
+  "pivot_pct": {
+    "Almaty": {
+      "sql": 55.4,
+      "git": 38.9,
+      "python": 30.8,
+      "docker": 28.8,
+      "javascript": 19.5,
+      "kubernetes": 16.0,
+      "linux": 15.3,
+      "qa": 15.0,
+      "java": 13.5,
+      "typescript": 10.9
+    },
+    "Astana": {
+      "sql": 56.7,
+      "git": 38.1,
+      "python": 33.9,
+      "docker": 32.2,
+      "javascript": 21.8,
+      "kubernetes": 13.9,
+      "linux": 14.2,
+      "qa": 10.3,
+      "java": 11.8,
+      "typescript": 11.6
+    }
+  },
+  "model": {
+    "rows": 955,
+    "junior": 297,
+    "senior": 658,
+    "train": 764,
+    "test": 191,
+    "baseline": {
+      "accuracy": 0.691,
+      "f1_macro": 0.409,
+      "f1_senior": 0.817
+    },
+    "logit": {
+      "accuracy": 0.791,
+      "f1_macro": 0.778,
+      "f1_senior": 0.831
+    },
+    "cv_f1_mean": 0.7737859183686695,
+    "cv_f1_std": 0.016055399140451038,
+    "cv_baseline": 0.4079341576447512,
+    "confusion": [
+      [
+        53,
+        6
+      ],
+      [
+        34,
+        98
+      ]
+    ],
+    "text_model": {
+      "accuracy": 0.8534031413612565,
+      "f1_macro": 0.8355068897637795
+    },
+    "odds_top": {
+      "skill: react": 1.57,
+      "n_skills": 1.85,
+      "skill: nodejs": 2.08,
+      "skill: vue": 2.34,
+      "ai_mention": 2.67,
+      "skill: cpp": 5.06,
+      "skill: kubernetes": 7.32,
+      "years_exp_filled": 18.45
+    },
+    "odds_bottom": {
+      "has_years": 0.23,
+      "skill: csharp": 0.34,
+      "skill: git": 0.38,
+      "skill: javascript": 0.4,
+      "skill: linux": 0.52,
+      "skill: qa": 0.65
+    },
+    "junior_words": [
+      "базовые",
+      "it",
+      "развиваться",
+      "желание",
+      "возможность",
+      "знание",
+      "git",
+      "aitu"
+    ],
+    "senior_words": [
+      "опыт",
+      "лет",
+      "ci",
+      "kubernetes",
+      "систем",
+      "ai",
+      "cd",
+      "архитектуры"
+    ]
+  }
+}

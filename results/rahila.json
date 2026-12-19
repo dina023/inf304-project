@@ -1,0 +1,74 @@
+{
+  "monthly_rows": 55,
+  "first_month": "2021-11",
+  "last_month": "2026-11",
+  "ai_first_q": 39.0,
+  "ai_last_q": 39.0,
+  "first_q": "2024Q1",
+  "last_q": "2026Q4",
+  "ai_slope_per_quarter": 0.7636363636363638,
+  "busiest_hour": 13,
+  "busiest_day": "Tuesday",
+  "weekday_share": 95.2769428939459,
+  "peak_hour_share": 19.879776728209535,
+  "scatter_r": 0.7230417308013356,
+  "scatter_pairs": 29,
+  "gap_lang": "Python",
+  "gap_city": "Astana",
+  "gap_job": 33.85955362003266,
+  "gap_repo": 14.47787610619469,
+  "masked": {
+    "phones": 2654,
+    "emails": 916,
+    "usernames": 8442
+  },
+  "residual": {
+    "phone_like": 0,
+    "email": 0,
+    "at_username": 0
+  },
+  "gh_columns": [
+    "city",
+    "repo_language"
+  ],
+  "unknown_city_pct": 21.103477887505367,
+  "non_kz_pct": 5.088020609703736,
+  "backup_rows": null,
+  "median_views": 3848.5,
+  "channels_median_range": [
+    339.0,
+    8163.0,
+    "@it_iskra",
+    "@workitkz"
+  ],
+  "heat_top": {
+    "more_almaty": [
+      "golang",
+      9.730722154222766,
+      4.191616766467066
+    ],
+    "more_astana": [
+      "react",
+      13.77245508982036,
+      9.4859241126071
+    ]
+  },
+  "senior_by_city": {
+    "Almaty": 40.032414910858996,
+    "Astana": 35.30465949820788
+  },
+  "junior_by_city": {
+    "Almaty": 21.06969205834684,
+    "Astana": 15.412186379928317
+  },
+  "salary_masked_posts": 251,
+  "ai_now": 39.4,
+  "ai_before": 19.799999999999997,
+  "peak_channel": [
+    "@devkz_jobs",
+    594,
+    926
+  ],
+  "level_unknown_pct": 66.18720480893087,
+  "n_charts": 9
+}

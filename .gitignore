@@ -1,0 +1,14 @@
+# secrets and private files: never commit
+tg_session.session
+*.session
+private/
+.env
+*.key
+key.txt
+# the unmasked SQLite file written by collect_telegram.py (the masked copy is allowed)
+data/raw/telegram_posts.db
+data/raw/telegram_posts_raw.csv
+# python
+__pycache__/
+.ipynb_checkpoints/
+*.pyc

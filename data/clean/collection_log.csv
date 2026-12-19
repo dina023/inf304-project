@@ -1,0 +1,4 @@
+source,role,method,script,raw_file,collected_at,raw_rows,covers_period,is_generated_rows
+Telegram public channels (9),main,Web API (Telethon) + SQLite,collection/collect_telegram.py,data/raw/telegram_posts_masked.db / telegram_posts_team.csv,2026-12-17,8252.0,2021-08-15 to 2026-12-17,0
+GitHub REST API (users in Kazakhstan),second source (merged),Web API,collection/collect_github_repos.py,data/raw/github_repos_raw.csv,see report,7111.0,snapshot of public repositories,0
+Jooble API,backup only (not merged),Web API,collection/collect_jooble.py,data/raw/jooble_vacancies_raw.csv (add it if you have it),see backup note,,n/a,0

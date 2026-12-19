@@ -1,0 +1,53 @@
+column,meaning,type,unit,source
+id,Unique post id: channel + Telegram message id,text,-,Telegram API
+channel,Public Telegram channel name,text,-,Telegram API
+message_id,Message number inside the channel,integer,-,Telegram API
+date_utc,Time the post was published (UTC),datetime,UTC,Telegram API
+text_clean,"Post text with phone, e-mail, @username and profile links masked",text,-,collect_telegram.py (mask_personal)
+views,Number of views when collected,integer,views,Telegram API
+forwards,Number of forwards when collected,integer,forwards,Telegram API
+reactions,Sum of emoji reactions (0 when none),integer,reactions,Telegram API; missing -> 0
+reactions_missing,1 if the API returned no reactions field,0/1,-,derived
+has_media,1 if the post has a picture/file,0/1,-,Telegram API
+collected_at,Time of our collection run,datetime,UTC,collection script
+is_generated,1 if the row is synthetic; always 0 here,0/1,-,team
+views_capped,views capped at the 99th percentile,number,views,derived
+views_log,log(1 + views_capped),number,log views,derived (NumPy)
+views_outlier,1 if views were above the 99th percentile,0/1,-,derived
+text_len,Length of the cleaned text,integer,characters,derived
+city,"City found in the text (Almaty, Astana, ..., Multiple, Unknown)",category,-,regex
+is_remote,1 if remote work is mentioned,0/1,-,regex
+has_salary,1 if a salary or pay field is mentioned,0/1,-,regex
+level,Junior / Middle / Senior / Unknown (title area of the post),category,-,regex
+years_exp,Required years of experience if written (NaN otherwise),number,years,regex
+ai_mention,1 if AI / ML / LLM / GPT words appear,0/1,-,regex
+n_skills,How many of the 23 skills appear,integer,skills,derived
+year,Calendar year of the post (Asia/Almaty),integer,year,derived
+month,Year-month of the post (Asia/Almaty),text,YYYY-MM,derived
+skill_python,1 if 'python' is mentioned (regex),0/1,-,regex
+skill_java,1 if 'java' is mentioned (regex),0/1,-,regex
+skill_javascript,1 if 'javascript' is mentioned (regex),0/1,-,regex
+skill_typescript,1 if 'typescript' is mentioned (regex),0/1,-,regex
+skill_csharp,1 if 'csharp' is mentioned (regex),0/1,-,regex
+skill_dotnet,1 if 'dotnet' is mentioned (regex),0/1,-,regex
+skill_cpp,1 if 'cpp' is mentioned (regex),0/1,-,regex
+skill_php,1 if 'php' is mentioned (regex),0/1,-,regex
+skill_golang,1 if 'golang' is mentioned (regex),0/1,-,regex
+skill_kotlin,1 if 'kotlin' is mentioned (regex),0/1,-,regex
+skill_swift,1 if 'swift' is mentioned (regex),0/1,-,regex
+skill_sql,1 if 'sql' is mentioned (regex),0/1,-,regex
+skill_react,1 if 'react' is mentioned (regex),0/1,-,regex
+skill_angular,1 if 'angular' is mentioned (regex),0/1,-,regex
+skill_vue,1 if 'vue' is mentioned (regex),0/1,-,regex
+skill_nodejs,1 if 'nodejs' is mentioned (regex),0/1,-,regex
+skill_docker,1 if 'docker' is mentioned (regex),0/1,-,regex
+skill_kubernetes,1 if 'kubernetes' is mentioned (regex),0/1,-,regex
+skill_aws,1 if 'aws' is mentioned (regex),0/1,-,regex
+skill_git,1 if 'git' is mentioned (regex),0/1,-,regex
+skill_linux,1 if 'linux' is mentioned (regex),0/1,-,regex
+skill_1c,1 if '1c' is mentioned (regex),0/1,-,regex
+skill_qa,1 if 'qa' is mentioned (regex),0/1,-,regex
+repo_language (GitHub),Main language of a public repository,category,-,GitHub REST API
+city (GitHub),City found in the user's public profile location; no names or IDs saved,category,-,GitHub REST API
+repo_count (GitHub clean),Number of repositories per city and language,integer,repositories,derived
+job_share_pct / repo_share_pct,Share of a city's vacancies / repositories that use a language,number,%,derived

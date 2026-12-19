@@ -1,0 +1,12 @@
+step,problem,action,rows_before,rows_after,rows_affected
+0 start,raw table as collected,none,8252,8252,0
+1 types,dates were text in UTC; numbers stored as text/float,"parsed to datetime, converted to Asia/Almaty, numeric columns coerced",8252,8252,8252
+2 missing,reactions missing (3029); views missing (0),reactions -> 0 plus flag column; views -> channel median,8252,8252,3029
+3 text,"URLs, emoji, odd spaces, non-breaking spaces in text","normalize_text(): NFKC, remove URL and emoji, collapse spaces",8252,8252,8138
+4 short posts,posts shorter than 80 characters,dropped,8252,8102,150
+5 duplicates,identical text reposted (of them 124 cross-posted to another channel),kept the earliest post of each text,8102,7633,469
+6 features,no structured columns in free text,"regex: city, is_remote, 23 skill_*, ai_mention, level, years_exp, has_salary",7633,7633,7633
+7 vacancy filter,"events, ads, courses, general news",kept posts that look like a vacancy,7633,5907,1726
+8 IT filter,"non-IT jobs (accountant, driver, sales)",kept posts with a skill or an IT role word,5907,4658,1249
+9 outliers,views above the 99th percentile (15518),"kept the row, capped views at p99, flag + log column",4658,4658,47
+10 units,time in UTC; text length in characters; views = number of Telegram views,all dates converted to Asia/Almaty (done in step 1); no currency conversion (salary amounts are not analysed),4658,4658,0

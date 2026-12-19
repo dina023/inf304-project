@@ -1,0 +1,183 @@
+{
+  "raw_rows": 8252,
+  "clean_rows": 4658,
+  "gh_raw_rows": 7111,
+  "gh_almaty_astana_pct": 81.81690338911545,
+  "channels": 9,
+  "n_cleaning_steps": 11,
+  "duplicates_removed": 469,
+  "cross_dups": 124,
+  "outlier_cap": 15518.15000000003,
+  "n_outliers": 47,
+  "merged_rows": 29,
+  "date_min": "2021-08-15",
+  "date_max": "2026-12-17",
+  "regex_errors": {
+    "city_error": 0,
+    "level_error": 0,
+    "ai_error": 0,
+    "skills_error": 1
+  },
+  "city_known_pct": 76.49205667668527,
+  "level_counts": {
+    "Unknown": 3083,
+    "Senior": 658,
+    "Middle": 620,
+    "Junior": 297
+  },
+  "cleaning_log": [
+    {
+      "step": "0 start",
+      "problem": "raw table as collected",
+      "action": "none",
+      "rows_before": 8252,
+      "rows_after": 8252,
+      "rows_affected": 0
+    },
+    {
+      "step": "1 types",
+      "problem": "dates were text in UTC; numbers stored as text/float",
+      "action": "parsed to datetime, converted to Asia/Almaty, numeric columns coerced",
+      "rows_before": 8252,
+      "rows_after": 8252,
+      "rows_affected": 8252
+    },
+    {
+      "step": "2 missing",
+      "problem": "reactions missing (3029); views missing (0)",
+      "action": "reactions -> 0 plus flag column; views -> channel median",
+      "rows_before": 8252,
+      "rows_after": 8252,
+      "rows_affected": 3029
+    },
+    {
+      "step": "3 text",
+      "problem": "URLs, emoji, odd spaces, non-breaking spaces in text",
+      "action": "normalize_text(): NFKC, remove URL and emoji, collapse spaces",
+      "rows_before": 8252,
+      "rows_after": 8252,
+      "rows_affected": 8138
+    },
+    {
+      "step": "4 short posts",
+      "problem": "posts shorter than 80 characters",
+      "action": "dropped",
+      "rows_before": 8252,
+      "rows_after": 8102,
+      "rows_affected": 150
+    },
+    {
+      "step": "5 duplicates",
+      "problem": "identical text reposted (of them 124 cross-posted to another channel)",
+      "action": "kept the earliest post of each text",
+      "rows_before": 8102,
+      "rows_after": 7633,
+      "rows_affected": 469
+    },
+    {
+      "step": "6 features",
+      "problem": "no structured columns in free text",
+      "action": "regex: city, is_remote, 23 skill_*, ai_mention, level, years_exp, has_salary",
+      "rows_before": 7633,
+      "rows_after": 7633,
+      "rows_affected": 7633
+    },
+    {
+      "step": "7 vacancy filter",
+      "problem": "events, ads, courses, general news",
+      "action": "kept posts that look like a vacancy",
+      "rows_before": 7633,
+      "rows_after": 5907,
+      "rows_affected": 1726
+    },
+    {
+      "step": "8 IT filter",
+      "problem": "non-IT jobs (accountant, driver, sales)",
+      "action": "kept posts with a skill or an IT role word",
+      "rows_before": 5907,
+      "rows_after": 4658,
+      "rows_affected": 1249
+    },
+    {
+      "step": "9 outliers",
+      "problem": "views above the 99th percentile (15518)",
+      "action": "kept the row, capped views at p99, flag + log column",
+      "rows_before": 4658,
+      "rows_after": 4658,
+      "rows_affected": 47
+    },
+    {
+      "step": "10 units",
+      "problem": "time in UTC; text length in characters; views = number of Telegram views",
+      "action": "all dates converted to Asia/Almaty (done in step 1); no currency conversion (salary amounts are not analysed)",
+      "rows_before": 4658,
+      "rows_after": 4658,
+      "rows_affected": 0
+    }
+  ],
+  "channel_table": [
+    {
+      "channel": "@devkz_jobs",
+      "posts": 1500,
+      "first_post": "2025-01-22T09:04:26+00:00",
+      "last_post": "2026-12-17T09:00:44+00:00",
+      "avg_views": 5448.0
+    },
+    {
+      "channel": "@workitkz",
+      "posts": 1481,
+      "first_post": "2025-06-25T10:35:38+00:00",
+      "last_post": "2026-12-16T05:29:02+00:00",
+      "avg_views": 9650.0
+    },
+    {
+      "channel": "@jobkz_1",
+      "posts": 1408,
+      "first_post": "2026-01-20T11:55:23+00:00",
+      "last_post": "2026-12-17T00:03:45+00:00",
+      "avg_views": 2010.0
+    },
+    {
+      "channel": "@itcom_kz",
+      "posts": 1395,
+      "first_post": "2026-01-05T05:06:51+00:00",
+      "last_post": "2026-12-17T07:29:53+00:00",
+      "avg_views": 1769.0
+    },
+    {
+      "channel": "@datajobskz",
+      "posts": 930,
+      "first_post": "2021-11-26T12:48:07+00:00",
+      "last_post": "2026-12-11T17:11:12+00:00",
+      "avg_views": 1222.0
+    },
+    {
+      "channel": "@aitujobs",
+      "posts": 702,
+      "first_post": "2021-08-15T17:45:17+00:00",
+      "last_post": "2026-11-27T13:45:19+00:00",
+      "avg_views": 2657.0
+    },
+    {
+      "channel": "@it_iskra",
+      "posts": 351,
+      "first_post": "2023-11-02T13:31:00+00:00",
+      "last_post": "2026-12-02T12:03:32+00:00",
+      "avg_views": 350.0
+    },
+    {
+      "channel": "@it_jobkz",
+      "posts": 246,
+      "first_post": "2025-06-26T10:04:10+00:00",
+      "last_post": "2026-03-25T08:23:17+00:00",
+      "avg_views": 740.0
+    },
+    {
+      "channel": "@rocket_tech_jobs",
+      "posts": 239,
+      "first_post": "2024-02-21T05:20:03+00:00",
+      "last_post": "2026-12-01T07:58:46+00:00",
+      "avg_views": 1197.0
+    }
+  ]
+}
