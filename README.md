@@ -8,7 +8,7 @@ Data sources: Public Telegram channels (main, Telethon + SQLite), GitHub REST AP
 | Path | Description |
 | --- | --- |
 | report.pdf | Final report (13 pages including appendices) |
-| slides.pdf | Defence presentation (9 slides, ~10 minutes) |
+| slides.pdf | Defence presentation (12 slides, ~10 minutes) |
 | analysis.ipynb | End-to-end reproducible analysis notebook |
 | dina_analysis.ipynb | Part 1: collection log, cleaning, regex features, wrangling, data dictionary |
 | kamshat_analysis.ipynb | Part 2: functions, NumPy aggregations, Junior/Senior modelling |
