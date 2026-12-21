@@ -1,4 +1,4 @@
-# secrets and private files: never commit
+# secrets and private files
 tg_session.session
 *.session
 private/
@@ -11,5 +11,4 @@ data/raw/telegram_posts_raw.csv
 # python
 __pycache__/
 .ipynb_checkpoints/
-*.pyc
-.idea/
+
